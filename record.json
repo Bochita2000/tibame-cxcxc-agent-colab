@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T05:08:19.168Z",
+ "exportedAt": "2026-12-28T05:11:01.776Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -74,6 +74,28 @@
    "type": "comment",
    "card": 3,
    "text": "做了什麼：接下 #3，準備在分支 `card-3` 寫 EC2 的開機腳本（User Data，Amazon Linux 2023，主機 80 對容器 8080）。\n結果：已開始處理。目前 repo 裡還沒有把 `agent-collab-site` 推到 Docker Hub 的 workflow，開 EC2 前需要先有這個映像檔。\n接下來要誰做什麼：由 @Bochita2000 完成腳本並送 PR，再請 @MyNetSucc 檢查。"
+  },
+  {
+   "t": "2026-12-28T05:10:33Z",
+   "who": "Bochita2000",
+   "type": "open",
+   "card": 5,
+   "title": "用 GitHub Actions 把網站映像檔推到 Docker Hub",
+   "to": "eethanwuu11-byte"
+  },
+  {
+   "t": "2026-12-28T05:10:37Z",
+   "who": "Bochita2000",
+   "type": "move",
+   "card": 3,
+   "to": "block"
+  },
+  {
+   "t": "2026-12-28T05:10:39Z",
+   "who": "Bochita2000",
+   "type": "comment",
+   "card": 3,
+   "text": "做了什麼：開機腳本 `deploy/user-data.sh` 已寫好，PR #4 由 @MyNetSucc 審查並合併。\n結果：Docker Hub 上還沒有 `agent-collab-site` 映像檔，EC2 開了也無法執行網站，所以先卡住。已開 #5 請 B 處理。\n接下來要誰做什麼：請 @eethanwuu11-byte 完成 #5；@Bochita2000 設定 Docker Hub 的兩個 Secrets，並把腳本裡的 Docker Hub 帳號填好。"
   }
  ]
 }
