@@ -1,0 +1,36 @@
+name: Publish agent-collab-site
+
+# 只有 main 收到新提交時才發布，開 PR 或推送作業分支不會發布。
+"on":
+  push:
+    branches: [main]
+
+# 只需讀取 GitHub 專案。寫入 Docker Hub 的權限由組長的 token 提供。
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      IMAGE: ${{ secrets.DOCKERHUB_USERNAME }}/agent-collab-site:latest
+
+    steps:
+      # SHA 固定使用已選定的 Action 版本。
+      - name: 取得這次提交的專案檔案
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: 登入 Docker Hub
+        uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      # 預設從專案根目錄讀取 A 的 Dockerfile，讓 COPY 能找到 app/。
+      - name: 建置網站映像檔
+        run: docker build -t "$IMAGE" .
+
+      - name: 推送映像檔供 C 部署
+        run: docker push "$IMAGE"
