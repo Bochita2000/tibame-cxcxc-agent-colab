@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T06:08:26.959Z",
+ "exportedAt": "2026-12-28T06:13:40.707Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -202,6 +202,13 @@
    "card": 8,
    "title": "練習",
    "to": "Bochita2000"
+  },
+  {
+   "t": "2026-12-28T06:13:14Z",
+   "who": "Bochita2000",
+   "type": "move",
+   "card": 8,
+   "to": "doing"
   }
  ]
 }
