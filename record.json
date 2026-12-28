@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T05:33:18.744Z",
+ "exportedAt": "2026-12-28T05:55:06.488Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -20,14 +20,14 @@
   },
   {
    "t": "2026-12-28T04:50:14Z",
-   "who": "MyNetSucc",
+   "who": "MaoChen-Yang",
    "type": "comment",
    "card": 1,
    "text": "做了什麼：確認並接下 #1，準備在分支 `card-1` 建立專案根目錄的 `Dockerfile`（使用 `nginxinc/nginx-unprivileged:alpine`、`EXPOSE 8080`）。\n結果：已開始處理；本機未安裝 Docker，後續將於 GitHub Codespaces 進行 build 與 run 測試。\n接下來要誰做什麼：由 @MyNetSucc 完成 `Dockerfile` 並於 Codespaces 驗證，測試成功後送 PR 並移至待驗收請 @eethanwuu11-byte 檢查。"
   },
   {
    "t": "2026-12-28T04:55:15Z",
-   "who": "MyNetSucc",
+   "who": "MaoChen-Yang",
    "type": "open",
    "card": 3,
    "title": "開 AWS EC2 並執行專題網站映像檔",
@@ -42,7 +42,7 @@
   },
   {
    "t": "2026-12-28T04:55:41Z",
-   "who": "MyNetSucc",
+   "who": "MaoChen-Yang",
    "type": "comment",
    "card": 1,
    "text": "做了什麼：在分支 `card-1` 新增根目錄 `Dockerfile`（`nginxinc/nginx-unprivileged:alpine`、`COPY app/ /usr/share/nginx/html/`、`EXPOSE 8080`），已於 GitHub Codespaces 完成 `docker build` 與 `docker run` 測試，並提交 PR #2（對應 #1）。\n結果：nginx/1.31.7 正常啟動於 8080 連接埠，瀏覽器開啟 Codespaces 轉發的 8080 預覽頁面可正常顯示「我們的專題網站」，按 Ctrl+C 後容器正常結束（exit code 0）。\n接下來要誰做什麼：請 @eethanwuu11-byte 依完成標準檢查 PR #2，符合後合併 PR 並將 #1 移至「完成」。"
@@ -166,6 +166,20 @@
    "type": "move",
    "card": 3,
    "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:54:19Z",
+   "who": "Bochita2000",
+   "type": "move",
+   "card": 3,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:54:20Z",
+   "who": "Bochita2000",
+   "type": "comment",
+   "card": 3,
+   "text": "做了什麼：@Bochita2000 已在 AWS 開好 EC2（Amazon Linux 2023），用 `deploy/user-data.sh` 執行 `dennis89106/agent-collab-site:latest`。\n結果：@Bochita2000 用瀏覽器確認網站打得開。\n接下來要誰做什麼：請 @MyNetSucc 打開網站，確認看得到「我們的專題網站」，符合就把 #3 移到「完成」。網址由 @Bochita2000 私下提供，不寫在卡片上。驗收完成前 EC2 會先開著。"
   }
  ]
 }
