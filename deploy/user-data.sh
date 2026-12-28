@@ -1,7 +1,7 @@
 #!/bin/bash
 # EC2 User Data（Amazon Linux 2023）：第一次開機時安裝 Docker 並執行專題網站。
-# 使用前把下一行換成組長的 Docker Hub 帳號。這裡不要放密碼或 token。
-DOCKERHUB_USER="請填組長的DockerHub帳號"
+# 組長的 Docker Hub 帳號。這裡不要放密碼或 token。
+DOCKERHUB_USER="dennis89106"
 
 set -euxo pipefail
 
