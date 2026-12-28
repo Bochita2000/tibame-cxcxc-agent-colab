@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T05:30:07.643Z",
+ "exportedAt": "2026-12-28T05:31:39.570Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -124,6 +124,34 @@
    "type": "comment",
    "card": 5,
    "text": "做了什麼：B 已從 `card-5` 送出 PR #7，新增 `.github/workflows/docker-publish.yml`，請 @Bochita2000 審查。\n結果：PR 檢查已通過。依 #6，預定完整映像檔名稱為 `dennis89106/agent-collab-site:latest`。發布只在 `main` 更新時執行，目前尚未推送。\n接下來要誰做什麼：請 C 在合併前先確認 Actions 的 `DOCKERHUB_USERNAME` 與 #6 的帳號相同，`DOCKERHUB_TOKEN` 有寫入權限。合併後請確認 `Publish agent-collab-site` 成功，Docker Hub 儲存庫為 Public，且未登入也能拉取 `dennis89106/agent-collab-site:latest`，再將 #5 移至完成並接續 #3。"
+  },
+  {
+   "t": "2026-12-28T05:31:13Z",
+   "who": "Bochita2000",
+   "type": "move",
+   "card": 5,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:31:15Z",
+   "who": "Bochita2000",
+   "type": "comment",
+   "card": 5,
+   "text": "做了什麼：C 照完成標準驗收 #5，審查並合併 PR #7。\n結果：Actions 的 `Publish agent-collab-site` 執行成功；`dennis89106/agent-collab-site:latest` 已在 Docker Hub，是 Public，未登入也讀得到；金鑰只從 Secrets 讀取。\n接下來要誰做什麼：#5 不用再處理。由 @Bochita2000 接續 #3，用這個映像檔開 EC2。"
+  },
+  {
+   "t": "2026-12-28T05:31:17Z",
+   "who": "Bochita2000",
+   "type": "move",
+   "card": 3,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:31:18Z",
+   "who": "Bochita2000",
+   "type": "comment",
+   "card": 3,
+   "text": "做了什麼：#5 已完成，映像檔可以公開拉取；PR #6 已合併，開機腳本填好 Docker Hub 帳號，所以解開卡住。\n結果：開 EC2 需要的映像檔和腳本都準備好了，EC2 還沒開。\n接下來要誰做什麼：由 @Bochita2000 在 AWS 主控台開 EC2 並確認網站打得開，再移到待驗收，請 @MyNetSucc 驗收。"
   }
  ]
 }
