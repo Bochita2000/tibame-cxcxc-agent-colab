@@ -1,6 +1,15 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T04:42:46.515Z",
- "events": []
+ "exportedAt": "2026-12-28T04:47:34.442Z",
+ "events": [
+  {
+   "t": "2026-12-28T04:47:04Z",
+   "who": "eethanwuu11-byte",
+   "type": "open",
+   "card": 1,
+   "title": "建立 Dockerfile，讓 app/ 網站可在容器的 8080 連接埠開啟",
+   "to": "MyNetSucc"
+  }
+ ]
 }
