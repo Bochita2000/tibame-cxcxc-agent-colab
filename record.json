@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T05:11:28.393Z",
+ "exportedAt": "2026-12-28T05:14:52.907Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -96,6 +96,20 @@
    "type": "comment",
    "card": 3,
    "text": "做了什麼：開機腳本 `deploy/user-data.sh` 已寫好，PR #4 由 @MyNetSucc 審查並合併。\n結果：Docker Hub 上還沒有 `agent-collab-site` 映像檔，EC2 開了也無法執行網站，所以先卡住。已開 #5 請 B 處理。\n接下來要誰做什麼：請 @eethanwuu11-byte 完成 #5；@Bochita2000 設定 Docker Hub 的兩個 Secrets，並把腳本裡的 Docker Hub 帳號填好。"
+  },
+  {
+   "t": "2026-12-28T05:14:27Z",
+   "who": "eethanwuu11-byte",
+   "type": "move",
+   "card": 5,
+   "to": "doing"
+  },
+  {
+   "t": "2026-12-28T05:14:38Z",
+   "who": "eethanwuu11-byte",
+   "type": "comment",
+   "card": 5,
+   "text": "做了什麼：B 已接下 #5，核對了 `Dockerfile` 和 #3 的 `deploy/user-data.sh`。\n結果：部署腳本使用 `agent-collab-site:latest`，主機 80 對應容器 8080。接下來會在 `card-5` 分支新增 GitHub Actions，讓 `main` 更新時自動建置並推送。\n接下來要誰做什麼：B 送 PR 給 C 驗收。請 @Bochita2000 確認 `DOCKERHUB_USERNAME`、`DOCKERHUB_TOKEN` 已設為 Actions 的 Repository secrets，並提供預定公開的 Docker Hub 映像檔名稱，方便核對 #3。請勿貼出 token。"
   }
  ]
 }
