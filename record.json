@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T05:32:05.377Z",
+ "exportedAt": "2026-12-28T05:32:54.400Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -152,6 +152,20 @@
    "type": "comment",
    "card": 3,
    "text": "做了什麼：#5 已完成，映像檔可以公開拉取；PR #6 已合併，開機腳本填好 Docker Hub 帳號，所以解開卡住。\n結果：開 EC2 需要的映像檔和腳本都準備好了，EC2 還沒開。\n接下來要誰做什麼：由 @Bochita2000 在 AWS 主控台開 EC2 並確認網站打得開，再移到待驗收，請 @MyNetSucc 驗收。"
+  },
+  {
+   "t": "2026-12-28T05:32:25Z",
+   "who": "MyNetSucc",
+   "type": "move",
+   "card": 3,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:32:27Z",
+   "who": "MyNetSucc",
+   "type": "move",
+   "card": 3,
+   "to": "doing"
   }
  ]
 }
