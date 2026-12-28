@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T05:55:06.488Z",
+ "exportedAt": "2026-12-28T05:58:43.446Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -180,6 +180,20 @@
    "type": "comment",
    "card": 3,
    "text": "做了什麼：@Bochita2000 已在 AWS 開好 EC2（Amazon Linux 2023），用 `deploy/user-data.sh` 執行 `dennis89106/agent-collab-site:latest`。\n結果：@Bochita2000 用瀏覽器確認網站打得開。\n接下來要誰做什麼：請 @MyNetSucc 打開網站，確認看得到「我們的專題網站」，符合就把 #3 移到「完成」。網址由 @Bochita2000 私下提供，不寫在卡片上。驗收完成前 EC2 會先開著。"
+  },
+  {
+   "t": "2026-12-28T05:58:14Z",
+   "who": "MaoChen-Yang",
+   "type": "move",
+   "card": 3,
+   "to": "done"
+  },
+  {
+   "t": "2026-12-28T05:58:15Z",
+   "who": "MaoChen-Yang",
+   "type": "comment",
+   "card": 3,
+   "text": "做了什麼：@MaoChen-Yang 以瀏覽器開啟 C 提供的 EC2 網站網址進行驗收。\n結果：網站打得開，可正常顯示「我們的專題網站」頁面，符合 #3 完成標準，已將 #3 移至「完成」。\n接下來要誰做什麼：請 @Bochita2000 確認留存截圖後，依附錄三終止 EC2 執行個體並刪除此次新建的安全群組，避免持續計費；後續可繼續進行單元 5（紅燈演練）與單元 6（播放重播與繳交紀錄檔）。"
   }
  ]
 }
