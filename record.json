@@ -1,7 +1,7 @@
 {
  "group": "tibame-cxcxc-agent-colab",
  "repo": "https://github.com/Bochita2000/tibame-cxcxc-agent-colab",
- "exportedAt": "2026-12-28T05:14:52.907Z",
+ "exportedAt": "2026-12-28T05:19:18.421Z",
  "events": [
   {
    "t": "2026-12-28T04:47:04Z",
@@ -110,6 +110,20 @@
    "type": "comment",
    "card": 5,
    "text": "做了什麼：B 已接下 #5，核對了 `Dockerfile` 和 #3 的 `deploy/user-data.sh`。\n結果：部署腳本使用 `agent-collab-site:latest`，主機 80 對應容器 8080。接下來會在 `card-5` 分支新增 GitHub Actions，讓 `main` 更新時自動建置並推送。\n接下來要誰做什麼：B 送 PR 給 C 驗收。請 @Bochita2000 確認 `DOCKERHUB_USERNAME`、`DOCKERHUB_TOKEN` 已設為 Actions 的 Repository secrets，並提供預定公開的 Docker Hub 映像檔名稱，方便核對 #3。請勿貼出 token。"
+  },
+  {
+   "t": "2026-12-28T05:18:35Z",
+   "who": "eethanwuu11-byte",
+   "type": "move",
+   "card": 5,
+   "to": "review"
+  },
+  {
+   "t": "2026-12-28T05:18:47Z",
+   "who": "eethanwuu11-byte",
+   "type": "comment",
+   "card": 5,
+   "text": "做了什麼：B 已從 `card-5` 送出 PR #7，新增 `.github/workflows/docker-publish.yml`，請 @Bochita2000 審查。\n結果：PR 檢查已通過。依 #6，預定完整映像檔名稱為 `dennis89106/agent-collab-site:latest`。發布只在 `main` 更新時執行，目前尚未推送。\n接下來要誰做什麼：請 C 在合併前先確認 Actions 的 `DOCKERHUB_USERNAME` 與 #6 的帳號相同，`DOCKERHUB_TOKEN` 有寫入權限。合併後請確認 `Publish agent-collab-site` 成功，Docker Hub 儲存庫為 Public，且未登入也能拉取 `dennis89106/agent-collab-site:latest`，再將 #5 移至完成並接續 #3。"
   }
  ]
 }
